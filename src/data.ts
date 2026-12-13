@@ -40,6 +40,7 @@ export const sections: Record<string, Topic[]> = {
       title: 'Vervangingsweerstand berekenen',
       url: 'https://denisekal.github.io/vervangingsweerstand/',
       kind: 'Rekenhulp'
+    }
   ]
 },
     { title: 'Licht', description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.', icon: '✧', links: [
