@@ -61,11 +61,12 @@ export const sections: Record<string, Topic[]> = {
       kind: 'Interactieve applet',
       appletUrl: 'https://denisekal.github.io/Vlakke-spiegel/'
     },
-    {
-      title: 'Oefenen met formules',
-      url: '#',
-      kind: 'Oefenen'
-    }
+{
+  title: 'Licht formuletrainer',
+  url: '',
+  kind: 'Interactieve formuletrainer',
+  appletUrl: 'https://denisekal.github.io/formuletrainerlicht/'
+},
   ]
 },
     { title: 'Radioactiviteit', description: 'Straling, halveringstijd en toepassingen.', icon: '☢', links: [] },
