@@ -1,4 +1,9 @@
-export type LinkItem = { title: string; url: string; kind?: string }
+export type LinkItem = {
+  title: string
+  url: string
+  kind?: string
+  appletUrl?: string
+}
 export type Topic = { title: string; description: string; icon: string; links: LinkItem[] }
 
 export const sections: Record<string, Topic[]> = {
@@ -12,7 +17,12 @@ export const sections: Record<string, Topic[]> = {
   natuurkunde: [
     { title: 'Elektriciteit', description: 'Stroom, spanning, weerstand en schakelingen.', icon: 'ϟ', links: [] },
     { title: 'Licht', description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.', icon: '✧', links: [
-      { title: 'Lichtstralen construeren – bolle lens', url: '#', kind: 'Applet' },
+      {
+  title: 'Beelden construeren bij een bolle lens',
+  url: '',
+  kind: 'Interactieve applet',
+  appletUrl: 'https://denisekal.github.io/kal-legt-uit/'
+},
       { title: 'Spiegelbeeld construeren', url: '#', kind: 'Animatie' },
       { title: 'Oefenen met formules', url: '#', kind: 'Oefenen' }
     ] },
