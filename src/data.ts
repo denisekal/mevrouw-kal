@@ -36,6 +36,10 @@ export const sections: Record<string, Topic[]> = {
       url: 'https://claude.ai/public/artifacts/b5fbd8b1-c2c3-482b-9843-63737e4ca74b',
       kind: 'Oefenen'
     }
+    {
+      title: 'Vervangingsweerstand berekenen',
+      url: 'https://denisekal.github.io/vervangingsweerstand/',
+      kind: 'Rekenhulp'
   ]
 },
     { title: 'Licht', description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.', icon: '✧', links: [
