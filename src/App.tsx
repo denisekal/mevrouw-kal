@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react'
 import { Link, Route, Routes, useParams } from 'react-router-dom'
 import { Atom, Search, ArrowUpRight, ArrowLeft, ExternalLink } from 'lucide-react'
+import { Analytics } from '@vercel/analytics/react'
 import { sections, sectionNames, Topic } from './data'
 
 function Header() {
@@ -222,6 +223,9 @@ export default function App() {
         <Route path="/:section/:topicSlug/applet/:appletSlug" element={<AppletPage/>}/>
         <Route path="/:section/:topicSlug" element={<TopicPage/>}/>
       </Routes>
+
+      <Analytics />
+
       <footer>
         <div className="footer-brand"><Atom size={20}/> Mevrouw Kal</div>
         <span>Natuurkunde & Scheikunde · Ontdek. Oefen. Begrijp.</span>
