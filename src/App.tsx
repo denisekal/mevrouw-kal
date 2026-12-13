@@ -27,16 +27,52 @@ function TileArt({ type }: {type:string}) {
   if (type === 'Natuurkunde') return <div className="art art-physics"><div className="orbit o1"/><div className="orbit o2"/><div className="planet"/></div>
   return <div className="art art-chem"><div className="flask"><span/></div><div className="bubble b1"/><div className="bubble b2"/><div className="molecule">●—●<br/>　╲●</div></div>
 }
+
 function Home() {
   const cards = [
     {name:'Vaardigheden', desc:'Rekenen, formules en grafieken', to:'/vaardigheden'},
     {name:'Natuurkunde', desc:'Begrijpen door te ontdekken', to:'/natuurkunde'},
     {name:'Scheikunde', desc:'Experimenteren en oefenen', to:'/scheikunde'}
   ]
-  return <><section className="hero"><div className="hero-copy"><span className="eyebrow">JOUW DIGITALE LEEROMGEVING</span><h1>Welkom bij<br/><em>Mevrouw Kal!</em></h1><p>Ontdek, oefen en begrijp. Een plek waar natuurkunde en scheikunde tot leven komen.</p><Link className="primary-btn" to="/natuurkunde">Ontdek de leeromgeving <ArrowUpRight size={18}/></Link></div><div className="hero-visual"><div className="hero-orbit orbit-a"/><div className="hero-orbit orbit-b"/><div className="hero-atom"><Atom size={150} strokeWidth={1.1}/></div><span className="spark s1">✦</span><span className="spark s2">✧</span><span className="spark s3">•</span></div></section>
-    <section className="cards-section"><div className="section-intro"><span className="eyebrow">KIES JE ONDERDEEL</span><h2>Waar gaan we mee aan de slag?</h2></div><div className="main-cards">{cards.map((c,i)=><Link to={c.to} className={`main-card card-${i}`} key={c.name}><TileArt type={c.name}/><div className="card-copy"><span className="card-number">0{i+1}</span><h3>{c.name}</h3><p>{c.desc}</p><span className="round-arrow"><ArrowUpRight size={20}/></span></div></Link>)}</div></section></>
+
+  return <>
+    <section className="hero">
+      <div className="hero-copy">
+        <span className="eyebrow">JOUW DIGITALE LEEROMGEVING</span>
+        <h1>Welkom bij<br/><em>Mevrouw Kal!</em></h1>
+        <p>Ontdek, oefen en begrijp. Een plek waar natuurkunde en scheikunde tot leven komen.</p>
+      </div>
+      <div className="hero-visual">
+        <div className="hero-orbit orbit-a"/>
+        <div className="hero-orbit orbit-b"/>
+        <div className="hero-atom"><Atom size={150} strokeWidth={1.1}/></div>
+        <span className="spark s1">✦</span>
+        <span className="spark s2">✧</span>
+        <span className="spark s3">•</span>
+      </div>
+    </section>
+
+    <section className="cards-section">
+      <div className="section-intro">
+        <span className="eyebrow">KIES JE ONDERDEEL</span>
+        <h2>Waar gaan we mee aan de slag?</h2>
+      </div>
+      <div className="main-cards">
+        {cards.map((c,i)=>
+          <Link to={c.to} className={`main-card card-${i}`} key={c.name}>
+            <TileArt type={c.name}/>
+            <div className="card-copy">
+              <span className="card-number">0{i+1}</span>
+              <h3>{c.name}</h3>
+              <p>{c.desc}</p>
+              <span className="round-arrow"><ArrowUpRight size={20}/></span>
+            </div>
+          </Link>
+        )}
+      </div>
+    </section>
+  </>
 }
-function slug(s:string) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') }
 function SectionPage() {
   const { section } = useParams()
   const key = section || ''
