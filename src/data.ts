@@ -43,16 +43,31 @@ export const sections: Record<string, Topic[]> = {
     }
   ]
 },
-    { title: 'Licht', description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.', icon: '✧', links: [
-      {
-  title: 'Beelden construeren bij een bolle lens',
-  url: '',
-  kind: 'Interactieve applet',
-  appletUrl: 'https://denisekal.github.io/kal-legt-uit/'
+
+{
+  title: 'Licht',
+  description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.',
+  icon: '✧',
+  links: [
+    {
+      title: 'Beelden construeren bij een bolle lens',
+      url: '',
+      kind: 'Interactieve applet',
+      appletUrl: 'https://denisekal.github.io/kal-legt-uit/'
+    },
+    {
+      title: 'Vlakke spiegel oefenen',
+      url: '',
+      kind: 'Interactieve applet',
+      appletUrl: 'https://denisekal.github.io/Vlakke-spiegel/'
+    },
+    {
+      title: 'Oefenen met formules',
+      url: '#',
+      kind: 'Oefenen'
+    }
+  ]
 },
-      { title: 'Spiegelbeeld construeren', url: '#', kind: 'Animatie' },
-      { title: 'Oefenen met formules', url: '#', kind: 'Oefenen' }
-    ] },
     { title: 'Radioactiviteit', description: 'Straling, halveringstijd en toepassingen.', icon: '☢', links: [] },
     { title: 'Heelal', description: 'Planeten, sterren en het ontstaan van het heelal.', icon: '✦', links: [] },
     { title: 'Beweging', description: 'Snelheid, afstand, tijd en beweging in grafieken.', icon: '➜', links: [] }
