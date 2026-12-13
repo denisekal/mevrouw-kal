@@ -827,16 +827,22 @@ footer {
   }
 }
 .applet-page {
-  padding-top: 35px;
+  padding: 20px 24px;
+  max-width: none;
+  width: 100%;
+}
+
+.applet-page .page-heading {
+  margin-bottom: 16px;
 }
 
 .applet-frame-wrap {
   width: 100%;
-  height: min(78vh, 850px);
-  min-height: 600px;
+  height: calc(100vh - 190px);
+  min-height: 700px;
   background: white;
-  border: 1px solid #e6edf1;
-  border-radius: 18px;
+  border: none;
+  border-radius: 12px;
   overflow: hidden;
 }
 
@@ -849,8 +855,12 @@ footer {
 }
 
 @media (max-width: 700px) {
+  .applet-page {
+    padding: 16px 10px;
+  }
+
   .applet-frame-wrap {
-    height: 75vh;
-    min-height: 500px;
+    height: calc(100vh - 160px);
+    min-height: 600px;
   }
 }
