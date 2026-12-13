@@ -35,7 +35,7 @@ export const sections: Record<string, Topic[]> = {
       title: 'Logisch redeneren – elektriciteit',
       url: 'https://claude.ai/public/artifacts/b5fbd8b1-c2c3-482b-9843-63737e4ca74b',
       kind: 'Oefenen'
-    }
+    },
     {
       title: 'Vervangingsweerstand berekenen',
       url: 'https://denisekal.github.io/vervangingsweerstand/',
