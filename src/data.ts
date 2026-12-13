@@ -15,7 +15,29 @@ export const sections: Record<string, Topic[]> = {
     { title: 'Onderzoeksvaardigheden', description: 'Van onderzoeksvraag tot conclusie.', icon: '⌕', links: [] }
   ],
   natuurkunde: [
-    { title: 'Elektriciteit', description: 'Stroom, spanning, weerstand en schakelingen.', icon: 'ϟ', links: [] },
+    
+{
+  title: 'Elektriciteit',
+  description: 'Stroom, spanning, weerstand en schakelingen.',
+  icon: 'ϟ',
+  links: [
+    {
+      title: 'Elektriciteit formuletrainer',
+      url: 'https://claude.ai/public/artifacts/e43c1da6-b5aa-4cfc-a5a6-59fe824ab3f4',
+      kind: 'Oefenen'
+    },
+    {
+      title: 'Rekenen aan schakelingen',
+      url: 'https://claude.ai/public/artifacts/ded9fb19-d45e-4c08-8858-58ade8d23e5e',
+      kind: 'Interactief oefenen'
+    },
+    {
+      title: 'Logisch redeneren – elektriciteit',
+      url: 'https://start.me/p/ogXGv9/natuurkunde-lnm',
+      kind: 'Oefenen'
+    }
+  ]
+},
     { title: 'Licht', description: 'Lichtstralen, lenzen, spiegels, het oog en brillen.', icon: '✧', links: [
       {
   title: 'Beelden construeren bij een bolle lens',
