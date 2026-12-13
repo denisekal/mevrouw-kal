@@ -73,6 +73,9 @@ function Home() {
     </section>
   </>
 }
+function slug(s:string) {
+  return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
+}
 function SectionPage() {
   const { section } = useParams()
   const key = section || ''
