@@ -76,7 +76,11 @@ export const sections: Record<string, Topic[]> = {
   scheikunde: [
     { title: 'Chemische reacties', description: 'Stoffen, reacties en reactievergelijkingen.', icon: '⚗', links: [] },
     { title: 'Chemische bindingen', description: 'Atomen, moleculen en bindingen.', icon: '⌬', links: [] },
-    { title: 'Massa en energie', description: 'Behoud van massa en energie bij reacties.', icon: '◈', links: [] }
+    { title: 'Massa en energie', description: 'Behoud van massa en energie bij reacties.', icon: '◈', links: [{
+  title: 'Elemententrainer',
+  url: 'https://denisekal.github.io/elemental-master/',
+  kind: 'applet'
+}] }
   ]
 }
 
